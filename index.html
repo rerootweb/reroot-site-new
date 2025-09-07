@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReRoot Space</title>
+    <style>
+      /* Reset and base styles */
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        background-color: #f7f7f7;
+      }
+      h1, h2, h3 {
+        margin: 0 0 0.5em;
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 1em;
+      }
+      /* Utility classes */
+      .section {
+        padding: 4rem 1.25rem;
+      }
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .text-center {
+        text-align: center;
+      }
+      .btn {
+        display: inline-block;
+        padding: 0.75rem 1.5rem;
+        border-radius: 999px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: background-color 0.2s ease;
+      }
+      .btn-green {
+        background-color: #16a34a;
+        color: #fff;
+      }
+      .btn-green:hover {
+        background-color: #15803d;
+      }
+      .btn-white {
+        background-color: #fff;
+        color: #333;
+      }
+      .btn-white:hover {
+        background-color: #f0f0f0;
+      }
+      .card {
+        background-color: #fff;
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 1.5rem;
+      }
+      .cards {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+      }
+      .cards > div {
+        flex: 1 1 250px;
+      }
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .gallery img {
+        width: 100%;
+        height: 14rem;
+        object-fit: cover;
+        border-radius: 0.5rem;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        flex: 1 1 280px;
+      }
+      footer {
+        background-color: #1f2937;
+        color: #f3f4f6;
+        padding: 3rem 1.25rem;
+      }
+      footer a {
+        color: #9ca3af;
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+      /* Hero section */
+      .hero {
+        position: relative;
+        background-image: url('hero.png');
+        background-size: cover;
+        background-position: center;
+        color: #fff;
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .hero::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+      }
+      .hero-content {
+        position: relative;
+        max-width: 700px;
+        padding: 2rem;
+      }
+      @media (max-width: 640px) {
+        .hero h1 {
+          font-size: 2rem;
+        }
+        .hero p {
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 style="font-size: 3rem; margin-bottom: 0.5rem;">ReRoot Space</h1>
+        <p style="font-size: 1.25rem; margin-bottom: 1.25rem;">
+          A dance studio in a farmhouse setting near Maddur (2&nbsp;hrs from
+          Bengaluru) for intimate movement retreats, workshops and residencies.
+        </p>
+        <p style="font-size: 1.5rem; font-weight: 600; margin-bottom: 0.5rem;">
+          Next retreat: 24–26 October 2025
+        </p>
+        <p style="margin-bottom: 1.25rem;">
+          Includes 5 guided sessions, stay &amp; meals (transport not included) • ₹5,500
+          per participant
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+          <a
+            href="https://wa.me/919353118319"
+            class="btn btn-green"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book via WhatsApp
+          </a>
+          <a href="mailto:rerootspace@gmail.com" class="btn btn-white">
+            Email Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" style="background-color: #f9fafb;">
+      <div class="container text-center">
+        <h2 style="font-size: 2rem; margin-bottom: 1rem;">About ReRoot Space</h2>
+        <p style="font-size: 1.125rem; max-width: 700px; margin: 0 auto;">
+          ReRoot Space is a nature‑surrounded dance studio where movement, nature
+          and community come together. Our farmhouse setting fosters deep
+          connection and creativity. We host intimate retreats, workshops and
+          residencies, and provide fresh home‑cooked meals — both vegetarian
+          and non‑vegetarian — for all guests.
+        </p>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section class="section">
+      <div class="container text-center">
+        <h2 style="font-size: 2rem; margin-bottom: 2rem;">Programs</h2>
+        <div class="cards">
+          <div class="card">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Weekend Movement Retreats</h3>
+            <p>
+              2.5&nbsp;day programs with 5 guided sessions, accommodation and
+              meals. A perfect blend of practice and rest. Transport not
+              included.
+            </p>
+          </div>
+          <div class="card">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Workshops &amp; Intensives</h3>
+            <p>
+              Focused sessions led by guest facilitators to dive deep into
+              specific practices or techniques.
+            </p>
+          </div>
+          <div class="card">
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem;">Residencies</h3>
+            <p>
+              Time and space for teachers and artists to research, create and
+              recharge in nature.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section class="section" style="background-color: #f9fafb;">
+      <div class="container text-center">
+        <h2 style="font-size: 2rem; margin-bottom: 2rem;">Facilities</h2>
+        <div class="cards">
+          <div>
+            <img src="interior.png" alt="Studio interior" style="width:100%; height:12rem; object-fit:cover; border-radius:0.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin-bottom:1rem;" />
+            <h3 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Nature‑surrounded studio</h3>
+            <p>Spacious dance floor with views of greenery and open sky.</p>
+          </div>
+          <div>
+            <img src="hero.png" alt="Movement retreat" style="width:100%; height:12rem; object-fit:cover; border-radius:0.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin-bottom:1rem;" />
+            <h3 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Shared accommodation</h3>
+            <p>Cosy rooms for up to 8 participants and separate spaces for teachers.</p>
+          </div>
+          <div>
+            <img src="farmland.png" alt="Meals" style="width:100%; height:12rem; object-fit:cover; border-radius:0.5rem; box-shadow:0 2px 8px rgba(0,0,0,0.1); margin-bottom:1rem;" />
+            <h3 style="font-size: 1.125rem; margin-bottom: 0.25rem;">Home‑cooked meals</h3>
+            <p>Freshly prepared veg &amp; non‑veg dishes to nourish your body.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Section -->
+    <section class="section">
+      <div class="container text-center">
+          <h2 style="font-size: 2rem; margin-bottom: 1rem;">Visit Us</h2>
+          <p style="max-width: 600px; margin: 0 auto 1.5rem;">
+            We are located in Maddur, Karnataka — about 2 hours from Bengaluru and 1
+            hour from Mysore. Use the link below to view our location on Google
+            Maps.
+          </p>
+          <a
+            href="https://maps.app.goo.gl/xDRTZQhQn2BDirbS8?g_st=ipc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-green"
+          >
+            Open in Google Maps
+          </a>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" style="background-color: #f9fafb;">
+      <div class="container text-center">
+        <h2 style="font-size: 2rem; margin-bottom: 2rem;">Gallery</h2>
+        <div class="gallery">
+          <img src="hero.png" alt="Dancing in nature" />
+          <img src="farmland.png" alt="Farmland" />
+          <img src="interior.png" alt="Interior" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container text-center">
+        <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Get in touch</h3>
+        <p style="margin-bottom: 0.5rem;">
+          WhatsApp: <a href="https://wa.me/919353118319" target="_blank" rel="noopener noreferrer">+91&nbsp;9353118319</a>
+        </p>
+        <p style="margin-bottom: 0.5rem;">
+          Email: <a href="mailto:rerootspace@gmail.com">rerootspace@gmail.com</a>
+        </p>
+        <p style="margin-bottom: 1.5rem;">
+          Instagram: <a href="https://www.instagram.com/reroot_space?igsh=MWRrZHgzM28wb3pmbA%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">@reroot_space</a>
+        </p>
+        <p style="font-size: 0.875rem; color: #9ca3af;">
+          © 2025 ReRoot Space. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
